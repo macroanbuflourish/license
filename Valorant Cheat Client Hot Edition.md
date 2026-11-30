@@ -32,7 +32,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/lVnolaDsZLjmYmdWO">
+  <a href="https://share.google/RqOIXyIEKYcydCzZD">
     <img src="https://img.shields.io/badge/DOWNLOAD_NOW-CLICK_HERE-red?style=for-the-badge&logo=github&labelColor=1A1A1A&color=ff0000" alt="Download" />
   </a>
 </div>
@@ -105,7 +105,7 @@ Launch Valorant. Your selected features will be active automatically in all game
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/lVnolaDsZLjmYmdWO">
+  <a href="https://share.google/RqOIXyIEKYcydCzZD">
     <img src="https://img.shields.io/badge/GET_STARTED-CLICK_HERE-red?style=for-the-badge&logo=github&labelColor=1A1A1A&color=ff0000" alt="Download" -->
   </a>
 </div>
@@ -191,7 +191,7 @@ No. Our development team has optimized the code to ensure that all features run 
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/lVnolaDsZLjmYmdWO">
+  <a href="https://share.google/RqOIXyIEKYcydCzZD">
     <img src="https://img.shields.io/badge/TRY_NOW-CLICK_HERE-red?style=for-the-badge&logo=github&labelColor=1A1A1A&color=ff0000" alt="Download" />
   </a>
 </div>
